@@ -1,3 +1,3 @@
 require "./lib/game"
 
-Game.new(Player.new("World"), AI.new("Alexa"))
+Game.new(AI.new("Watson", "X"), AI.new("Alexa", "O"))
